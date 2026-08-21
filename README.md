@@ -1,6 +1,6 @@
 <img src="resources/mapa/Logo_winxp.png" width="200" alt="Logo WinXP">
 
-# Trojan.Enzinho.exe Bullet Heaven 
+# Trojan.Enzinho.exe_BulletHeaven 
 
 > Um jogo de sobrevivência em arena e combate dinâmico no estilo retro/pixel art, construído em C++23 e Raylib, inspirado na estética do Windows XP e conceitos de cibersegurança.
 
@@ -50,8 +50,7 @@ O projeto foi construído utilizando os padrões modernos do **C++23** e princí
 
 1. **Clone este repositório:**
    ```bash
-   git clone [https://github.com/ArthurBrandino/Trojan.Enzinho.exe.git](https://github.com/ArthurBrandino/Trojan.Enzinho.exe_BulletHeaven 
-.git)
+   git clone [https://github.com/ArthurBrandino/Trojan.Enzinho.exe.git](https://github.com/ArthurBrandino/Trojan.Enzinho.exe_BulletHeaven.git)
     ```
 2. **Navegue até o diretório do projeto:**
   ```bash
