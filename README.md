@@ -49,9 +49,9 @@ O projeto foi construído utilizando os padrões modernos do **C++23** e princí
 ### Passo a Passo
 
 1. **Clone este repositório:**
-   ```bash
-   git clone [https://github.com/ArthurBrandino/Trojan.Enzinho.exe.git](https://github.com/ArthurBrandino/Trojan.Enzinho.exe_BulletHeaven.git)
-    ```
+  ```bash
+  git clone [https://github.com/ArthurBrandino/Trojan.Enzinho.exe.git](https://github.com/ArthurBrandino/Trojan.Enzinho.exe_BulletHeaven.git)
+   ```
 2. **Navegue até o diretório do projeto:**
   ```bash
   cd Trojan.Enzinho.exe/CJOPROO
@@ -69,6 +69,7 @@ Selecione a opção Run na aba Run & Debug (Ctrl + Shift + D).
 
 Pressione F5 para compilar e rodar automaticamente.
 
-👨‍💻 Autores
+
+**👨‍💻 Autores**
 
 Desenvolvido por: Arthur Brandino | Artes feitas por: Nicholas Koedel
